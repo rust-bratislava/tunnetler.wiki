@@ -14,6 +14,7 @@ So if you would later in code create an instance of our CoordinateStruct, you ca
 
 ```
 let coordinates = CoordinateStruct{x: 10.21, y:4.82};
+
 println!("This is my x: {}", coordinates.x);
 println!("This is my y: {}", coordinates.y);
 ```
@@ -22,7 +23,7 @@ Seems familiar... so where is the real difference between `struct` and tradition
 
 ## No inheritance allowed
 
-You cant really inherit struct properties and methods from another structs. But do not worry. Rust have found more cool way how to share struct properties using `Traits`. You can see `Trait` for example from PHP. `Trait` is in general just declared set of properties, which you can reuse and implement among multiple `structs`.
+You cant really inherit struct properties and methods from another structs a you would using traditional classes. But do not worry. Rust have found more fancy way how to share struct properties using `Traits`. You can see `Trait` for example from PHP. `Trait` is in general just declared set of properties, which you can reuse and implement among multiple `structs`. 
 
 ## Rust's decoupling data from behaviour philosophy
 
