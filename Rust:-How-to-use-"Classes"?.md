@@ -4,11 +4,12 @@ This article may be usefull if you are trying to learn Rust and you came from `J
 
 Lets say you want to create `struct` (or class) for your coordinate object for example. You can declare `struct` as follows:
 
-`struct CoordinateStruct {`
-    `x: f32,`
-    `y: f32,`
-`}`
-
+```
+struct CoordinateStruct {
+    x: f32,
+    y: f32,
+}
+```
 So if you would later in code create an instance of our CoordinateStruct, you can set its data upon creation and later use it as  you would classes in other languages:
 
 `let coordinates = CoordinateStruct{x: 10.21, y:4.82};`
